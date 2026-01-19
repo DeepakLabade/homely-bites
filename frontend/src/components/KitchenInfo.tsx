@@ -6,7 +6,6 @@ import {
   CardHeader,
   CardTitle,
 } from "./ui/card"
-import { Dot } from "lucide-react"
 
 type Props = {
   kitchen: Kitchen

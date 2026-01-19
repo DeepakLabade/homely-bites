@@ -12,11 +12,9 @@ import {
 } from "./ui/select"
 import { ORDER_STATUS } from "@/config/order-status-config"
 import {
-  useUpdateMyKitchen,
   useUpdateMyKitchenOrder,
 } from "@/api/MyKitchenApi"
 import { useEffect, useState } from "react"
-import { stat } from "fs"
 
 type Props = {
   order: Order
@@ -39,16 +37,6 @@ const OrderItemCard = ({ order }: Props) => {
     setStatus(newStatus)
   }
 
-  const getTime = () => {
-    const orderDateTime = new Date(order.createdAt)
-
-    const hours = orderDateTime.getHours()
-    const minutes = orderDateTime.getMinutes()
-
-    const paddedMinutes = minutes < 10 ? `0${minutes}` : minutes
-
-    return `${hours}:${paddedMinutes}`
-  }
   return (
     <Card>
       <CardHeader>

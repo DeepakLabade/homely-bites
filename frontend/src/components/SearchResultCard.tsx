@@ -1,5 +1,4 @@
 import { Link } from "react-router-dom"
-import { Banknote, Clock, Dot } from "lucide-react"
 import { Kitchen } from "@/types"
 import { AspectRatio } from "./ui/aspect-ratio"
 
@@ -50,10 +49,8 @@ type Props = {
 // export default SearchResultCard
 
 
-import * as React from 'react';
 import Card from '@mui/material/Card';
 import CardContent from '@mui/material/CardContent';
-import CardMedia from '@mui/material/CardMedia';
 import Typography from '@mui/material/Typography';
 import CardActionArea from '@mui/material/CardActionArea';
 

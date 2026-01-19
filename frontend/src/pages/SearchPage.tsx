@@ -18,17 +18,8 @@ const SearchPage = () => {
     sortOption: "bestMatch",
   })
 
-  const [isExpanded, setIsExpanded] = useState<boolean>(false)
 
   const { result, isLoading } = useSearchKitchen(searchState, city)
-
-  const setSortOption = (sortOption: string) => {
-    setSearchState((prevState) => ({
-      ...prevState,
-      sortOption,
-      page: 1,
-    }))
-  }
 
   const setSearchQuery = (searchFormData: SearchForm) => {
     setSearchState((prevState) => ({

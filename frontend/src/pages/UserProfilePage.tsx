@@ -1,4 +1,4 @@
-import { useGetMyUser, useUpdateMyUser } from "@/api/myuserapi"
+import { useGetMyUser, useUpdateMyUser } from "@/api/MyUserApi"
 import UserProfileForm from "@/forms/user-profile-form/UserProfileForm"
 
 const UserProfilePage = () => {

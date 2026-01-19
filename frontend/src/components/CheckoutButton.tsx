@@ -6,7 +6,7 @@ import UserProfileForm, {
   UserFormData,
 } from "@/forms/user-profile-form/UserProfileForm"
 import { Dialog, DialogContent, DialogTrigger } from "./ui/dialog"
-import { useGetMyUser } from "@/api/myuserapi"
+import { useGetMyUser } from "@/api/MyUserApi"
 
 type Props = {
   onCheckout: (userFromData: UserFormData) => void
